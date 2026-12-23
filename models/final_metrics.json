@@ -1,0 +1,8 @@
+{
+  "MAE_USD": 16673.316995509493,
+  "RMSE_USD": 32077.761954172907,
+  "R2": 0.8572491201693319,
+  "test_rows": 440,
+  "selected_model": "Linear Regression",
+  "tuned_candidate_selected": true
+}

@@ -1,0 +1,214 @@
+{
+  "model_name": "Gradient Boosting",
+  "model_version": "1.1.0",
+  "trained_at_utc": "2026-12-23T22:15:02+00:00",
+  "features": [
+    "Neighborhood",
+    "MS Zoning",
+    "Bldg Type",
+    "House Style",
+    "Kitchen Qual",
+    "Overall Qual",
+    "Overall Cond",
+    "Year Built",
+    "Gr Liv Area",
+    "Lot Area",
+    "Total Bsmt SF",
+    "Garage Cars",
+    "Garage Area",
+    "Full Bath",
+    "Bedroom AbvGr"
+  ],
+  "numeric_features": [
+    "Overall Qual",
+    "Overall Cond",
+    "Year Built",
+    "Gr Liv Area",
+    "Lot Area",
+    "Total Bsmt SF",
+    "Garage Cars",
+    "Garage Area",
+    "Full Bath",
+    "Bedroom AbvGr"
+  ],
+  "categorical_features": [
+    "Neighborhood",
+    "MS Zoning",
+    "Bldg Type",
+    "House Style",
+    "Kitchen Qual"
+  ],
+  "numeric_ranges": {
+    "Overall Qual": [
+      1,
+      10
+    ],
+    "Overall Cond": [
+      1,
+      10
+    ],
+    "Year Built": [
+      1800,
+      2026
+    ],
+    "Gr Liv Area": [
+      1,
+      20000
+    ],
+    "Lot Area": [
+      1,
+      500000
+    ],
+    "Total Bsmt SF": [
+      0,
+      10000
+    ],
+    "Garage Cars": [
+      0,
+      10
+    ],
+    "Garage Area": [
+      0,
+      5000
+    ],
+    "Full Bath": [
+      0,
+      20
+    ],
+    "Bedroom AbvGr": [
+      0,
+      20
+    ]
+  },
+  "categories": {
+    "Neighborhood": [
+      "Blmngtn",
+      "Blueste",
+      "BrDale",
+      "BrkSide",
+      "ClearCr",
+      "CollgCr",
+      "Crawfor",
+      "Edwards",
+      "Gilbert",
+      "Greens",
+      "GrnHill",
+      "IDOTRR",
+      "Landmrk",
+      "MeadowV",
+      "Mitchel",
+      "NAmes",
+      "NPkVill",
+      "NWAmes",
+      "NoRidge",
+      "NridgHt",
+      "OldTown",
+      "SWISU",
+      "Sawyer",
+      "SawyerW",
+      "Somerst",
+      "StoneBr",
+      "Timber",
+      "Veenker"
+    ],
+    "MS Zoning": [
+      "A (agr)",
+      "C (all)",
+      "FV",
+      "I (all)",
+      "RH",
+      "RL",
+      "RM"
+    ],
+    "Bldg Type": [
+      "1Fam",
+      "2fmCon",
+      "Duplex",
+      "Twnhs",
+      "TwnhsE"
+    ],
+    "House Style": [
+      "1.5Fin",
+      "1.5Unf",
+      "1Story",
+      "2.5Fin",
+      "2.5Unf",
+      "2Story",
+      "SFoyer",
+      "SLvl"
+    ],
+    "Kitchen Qual": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "Po",
+      "TA"
+    ]
+  },
+  "training_ranges": {
+    "Overall Qual": [
+      1.0,
+      10.0
+    ],
+    "Overall Cond": [
+      1.0,
+      9.0
+    ],
+    "Year Built": [
+      1872.0,
+      2010.0
+    ],
+    "Gr Liv Area": [
+      334.0,
+      5642.0
+    ],
+    "Lot Area": [
+      1300.0,
+      215245.0
+    ],
+    "Total Bsmt SF": [
+      0.0,
+      6110.0
+    ],
+    "Garage Cars": [
+      0.0,
+      4.0
+    ],
+    "Garage Area": [
+      0.0,
+      1488.0
+    ],
+    "Full Bath": [
+      0.0,
+      4.0
+    ],
+    "Bedroom AbvGr": [
+      0.0,
+      8.0
+    ]
+  },
+  "params": {
+    "subsample": 0.7,
+    "n_estimators": 250,
+    "min_samples_leaf": 1,
+    "max_features": 0.6,
+    "max_depth": 3,
+    "loss": "huber",
+    "learning_rate": 0.06
+  },
+  "selected_candidate": "GB tuned",
+  "target": "SalePrice",
+  "random_state": 42,
+  "rows": {
+    "train": 2051,
+    "validation": 439,
+    "test": 440
+  },
+  "versions": {
+    "python": "3.13.14",
+    "scikit-learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "2.3.3"
+  },
+  "model_sha256": "411e436788b112d2c01ec303f508cb8a1e6198213c5399eadb1093bca6b7231a"
+}
