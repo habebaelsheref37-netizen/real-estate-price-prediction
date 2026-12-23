@@ -1,0 +1,40 @@
+artifact_path: file:///C:/Users/Habeba%20Elshref/Downloads/real-estate-price-prediction/mlartifacts/models/m-1db677a7fcd14135baa25451e2a4786d/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.17
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.10.0
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.19.0
+model_id: m-1db677a7fcd14135baa25451e2a4786d
+model_size_bytes: 621377
+model_uuid: m-1db677a7fcd14135baa25451e2a4786d
+prompts: null
+run_id: cde3bfee9d54481caeb793f0ecd6dafb
+signature:
+  inputs: '[{"type": "string", "name": "Neighborhood", "required": true}, {"type":
+    "string", "name": "MS Zoning", "required": true}, {"type": "string", "name": "Bldg
+    Type", "required": true}, {"type": "string", "name": "House Style", "required":
+    true}, {"type": "string", "name": "Kitchen Qual", "required": true}, {"type":
+    "double", "name": "Overall Qual", "required": true}, {"type": "double", "name":
+    "Overall Cond", "required": true}, {"type": "double", "name": "Year Built", "required":
+    true}, {"type": "double", "name": "Gr Liv Area", "required": true}, {"type": "double",
+    "name": "Lot Area", "required": true}, {"type": "double", "name": "Total Bsmt
+    SF", "required": true}, {"type": "double", "name": "Garage Cars", "required":
+    true}, {"type": "double", "name": "Garage Area", "required": true}, {"type": "double",
+    "name": "Full Bath", "required": true}, {"type": "double", "name": "Bedroom AbvGr",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-23 22:48:21.946461'
