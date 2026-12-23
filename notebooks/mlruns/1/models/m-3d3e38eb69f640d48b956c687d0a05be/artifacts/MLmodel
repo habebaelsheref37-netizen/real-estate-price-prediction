@@ -1,0 +1,26 @@
+artifact_path: file:c:/Users/Habeba Elshref/Downloads/Real-Estate-Price-Prediction
+  (1)/Real-Estate-Price-Prediction/notebooks/mlruns/1/models/m-3d3e38eb69f640d48b956c687d0a05be/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.17
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - numpy.dtype
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.19.0
+model_id: m-3d3e38eb69f640d48b956c687d0a05be
+model_size_bytes: 625758
+model_uuid: m-3d3e38eb69f640d48b956c687d0a05be
+prompts: null
+run_id: 89b18cf43ae24dad84110e575230b416
+utc_time_created: '2026-12-23 16:05:57.246938'
